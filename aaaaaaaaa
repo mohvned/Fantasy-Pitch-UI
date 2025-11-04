@@ -1,0 +1,85 @@
+<div class="fantasy-pitch">
+    <div class="lineup-row goalkeeper-row"></div>
+    <div class="lineup-row defender-row"></div>
+    <div class="lineup-row midfield-row"></div>
+    <div class="lineup-row forward-row"></div>
+    
+    <div class="bench-area">
+        <h3 class="bench-title">مقاعد البدلاء</h3>
+    </div>
+</div>
+.fantasy-pitch {
+    /* صورة الملعب كخلفية */
+    background-image: url('path/to/high-quality-pitch-image.jpg');
+    background-size: cover;
+    background-position: center;
+    width: 900px; /* أو حجم مناسب لشاشتك */
+    height: 600px; 
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 
+                inset 0 0 50px rgba(0, 0, 0, 0.3); /* ظل أسطوري */
+    margin: 20px auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* توزيع الخطوط */
+    position: relative; /* لتحديد مواضع اللاعبين بدقة */
+}
+
+/* تنسيق صفوف اللاعبين (لتحديد مواقعهم بشكل عام) */
+.lineup-row {
+    display: flex;
+    justify-content: space-around; /* توزيع اللاعبين أفقيًا */
+    padding: 10px 0;
+}<div class="player-card">
+    <div class="kit-icon" style="background-color: #FF0000; border: 2px solid #FFFFFF;">
+        </div>
+    <p class="player-name">محمد صلاح</p>
+    <p class="player-club-points">ليفربول | 12 نقطة</p>
+    <div class="status-indicator captain">C</div> </div>v.player-card {
+    /* تصميم البطاقة لتبدو وكأنها علامة على أرض الملعب */
+    background-color: rgba(30, 30, 30, 0.9); /* خلفية شبه شفافة */
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    text-align: center;
+    width: 100px; /* حجم البطاقة */
+    font-size: 10px;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.5); /* إضاءة حول اللاعب */
+    cursor: pointer;
+    transition: transform 0.2s; /* تأثير عند تمرير المؤشر */
+}
+
+.player-card:hover {
+    transform: scale(1.1);
+}
+
+.kit-icon {
+    /* لتمثيل قميص النادي */
+    width: 30px;
+    height: 30px;
+    margin: 0 auto 3px;
+    border-radius: 50%; /* أو شكل مستطيل صغير للقميص */
+    /* **ملاحظة:** لون الخلفية والحواف سيمثل لون قميص النادي الفعلي */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.status-indicator {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: gold;
+    color: black;
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    font-size: 10px;
+    line-height: 15px;
+}const teamSquad = [
+    { name: "صلاح", club: "ليفربول", pos: "MID", kitColor: "#C8102E", isCaptain: true, points: 12 },
+    { name: "فان دايك", club: "ليفربول", pos: "DEF", kitColor: "#C8102E", isCaptain: false, points: 6 },
+    // ... بيانات باقي اللاعبين
+]
